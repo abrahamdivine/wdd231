@@ -74,3 +74,52 @@
     }
 
 }
+@media screen and (min-width: 640px) {
+
+    .hero-image {
+        height: 420px;
+    }
+
+    .hero-content {
+        padding: 50px;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .events-section {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .events-section h2 {
+        grid-column: 1 / -1;
+    }
+
+    .spotlights-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+
+    .hero-image {
+        height: 480px;
+    }
+
+    .hero-content h1 {
+        font-size: 3.5rem;
+    }
+
+    .spotlights-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .events-section,
+    .weather-section,
+    .spotlights-section {
+        padding: 35px;
+    }
+}

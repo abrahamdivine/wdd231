@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:description" content="Discover local businesses, events and opportunities in Ikeja, Lagos.">
+    <meta name="author" content="Ameh Divine">
+
+<title>Home Page | Lagos Connect</title>
+
+<!-- Favicon -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+<!-- Facebook Open Graph Metadata -->
+<meta property="og:title" content="Lagos Connect | Business Directory">
+<meta property="og:description" content="Discover and connect with businesses in Ikeja, Lagos.">
+<meta property="og:image" content="https://abrahamdivine.github.io/wdd231/chamber/images/hero.jpg">
+<meta property="og:url" content="https://abrahamdivine.github.io/wdd231/chamber/directory.html">
+<meta property="og:type" content="website">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- CSS Files -->
+<link rel="stylesheet" href="styles/normalize.css">
+<link rel="stylesheet" href="styles/small.css">
+<link rel="stylesheet" href="styles/larger.css">
+
+<!-- JavaScript -->
+<script src="scripts/home.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="header-container">
+
+        <a href="index.html" class="brand">
+            <img src="images/logo.svg" alt="Lagos Connect logo">
+            <span>Lagos Connect</span>
+        </a>
+
+        <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a href="discover.html">Discover</a>
+            <a href="directory.html" class="active" aria-current="page">Directory</a>
+            <a href="join.html">Join</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+ <!-- HERO SECTION -->
+    <section class="hero">
+
+        <img
+            src="images/hero.jpeg"
+            alt="A busy Lagos business district"
+            class="hero-image"
+        >
+
+        <div class="hero-content">
+            <h1>Welcome to Lagos Connect</h1>
+
+            <p>
+                Connecting local businesses, creating opportunities
+                and strengthening our community.
+            </p>
+
+            <a href="join.html" class="hero-button">
+                Join the Chamber
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- CURRENT EVENTS -->
+    <section class="events-section">
+
+        <h2>Upcoming Events</h2>
+
+        <div class="event-card">
+            <h3>Ikeja Business Networking Forum</h3>
+
+            <p>
+                Connect with entrepreneurs, business owners
+                and professionals in Ikeja.
+            </p>
+
+            <p><strong>Date:</strong> To be announced</p>
+        </div>
+
+        <div class="event-card">
+            <h3>Lagos Small Business Exhibition</h3>
+
+            <p>
+                Discover local brands, products and services
+                while supporting businesses in our community.
+            </p>
+
+            <p><strong>Date:</strong> To be announced</p>
+        </div>
+
+    </section>
+
+
+    <!-- WEATHER SECTION -->
+    <section class="weather-section">
+
+        <h2>Ikeja Weather</h2>
+
+        <div id="current-weather">
+            <p>Loading current weather...</p>
+        </div>
+
+        <h3>Three-Day Forecast</h3>
+
+        <div id="weather-forecast">
+            <p>Loading forecast...</p>
+        </div>
+
+    </section>
+
+
+    <!-- BUSINESS SPOTLIGHTS -->
+    <section class="spotlights-section">
+
+        <h2>Business Spotlights</h2>
+
+        <p>
+            Meet some of the businesses making a difference
+            in our community.
+        </p>
+
+        <div id="spotlights-container" class="spotlights-grid">
+            <p>Loading business spotlights...</p>
+        </div>
+
+    </section>
+</main>
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-contact">
+            <h2>Lagos Connect</h2>
+            <p>Ikeja, Lagos, Nigeria</p>
+            <p>Email: info@lagosconnect.example</p>
+            <p>Phone: 08065543270</p>
+        </div>
+
+        <div class="footer-development">
+            <p>Ameh Divine</p>
+            <p>WDD 231 - Web Frontend Development</p>
+            <p>© <span id="current-year"></span> Lagos Connect</p>
+            <p>Last Modified: <span id="last-modified"></span></p>
+        </div>
+ 
+    </div>
+
+</footer>
+
+</body>
+</html>
