@@ -446,3 +446,213 @@ footer h2 {
     color: #14532D;
     font-weight: bold;
 }
+
+/* =========================
+   JOIN PAGE
+========================= */
+
+.join-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px 15px;
+}
+
+.join-heading {
+    text-align: center;
+    background-color: #E8F5E9;
+    padding: 35px 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.join-heading h1 {
+    color: #14532D;
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.join-heading p {
+    color: #444;
+    line-height: 1.6;
+}
+
+.join-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 35px;
+}
+
+/* FORM */
+
+.form-section {
+    background: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.form-section h2,
+.membership-section h2 {
+    color: #14532D;
+    margin-bottom: 22px;
+}
+
+.join-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.join-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-weight: 600;
+    color: #222;
+}
+
+.join-form input:not([type="submit"]),
+.join-form select,
+.join-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fafafa;
+    font-size: 1rem;
+}
+
+.join-form input:focus,
+.join-form select:focus,
+.join-form textarea:focus {
+    outline: 2px solid #4CAF50;
+    border-color: #14532D;
+    background: white;
+}
+
+.join-form textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    background-color: #14532D;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.submit-button:hover {
+    background-color: #4CAF50;
+}
+
+/* MEMBERSHIP CARDS */
+
+.membership-section {
+    padding: 10px 0;
+}
+
+.membership-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.membership-card {
+    background: white;
+    border: 1px solid #d5e5d5;
+    border-radius: 10px;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+    animation: cardEntrance 0.8s ease both;
+}
+
+.membership-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.membership-card:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.membership-card:nth-child(4) {
+    animation-delay: 0.6s;
+}
+
+.membership-card h3 {
+    color: #14532D;
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.membership-card p {
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.membership-card button {
+    background: #14532D;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.membership-card button:hover {
+    background: #4CAF50;
+}
+
+/* INITIAL ANIMATION */
+
+@keyframes cardEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MODALS */
+
+dialog {
+    width: min(90%, 450px);
+    margin: auto;
+    padding: 30px;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+}
+
+dialog::backdrop {
+    background: rgba(0,0,0,0.6);
+}
+
+dialog h2 {
+    color: #14532D;
+    margin-bottom: 20px;
+}
+
+dialog ul {
+    padding-left: 20px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+dialog button {
+    background: #14532D;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}

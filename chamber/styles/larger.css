@@ -123,3 +123,35 @@
         padding: 35px;
     }
 }
+
+@media screen and (min-width: 768px) {
+
+    .join-main {
+        padding: 35px 25px;
+    }
+
+    .join-layout {
+        grid-template-columns: 1.5fr 1fr;
+        align-items: start;
+        gap: 30px;
+    }
+
+    .membership-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .join-heading h1 {
+        font-size: 2.8rem;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+
+    .join-layout {
+        grid-template-columns: 1.6fr 1fr;
+    }
+
+    .membership-card {
+        padding: 30px 20px;
+    }
+}

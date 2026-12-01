@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Application Received | Lagos Connect</title>
+
+<meta name="description" content="Your Lagos Connect membership application has been received.">
+
+<meta name="author" content="Ameh Divine">
+
+
+<!-- Favicon -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+<!-- Facebook Open Graph Metadata -->
+<meta property="og:title" content="Lagos Connect | Join Page">
+<meta property="og:description" content="Discover and connect with businesses in Ikeja, Lagos.">
+<meta property="og:image" content="https://abrahamdivine.github.io/wdd231/chamber/images/hero.jpg">
+<meta property="og:url" content="https://abrahamdivine.github.io/wdd231/chamber/directory.html">
+<meta property="og:type" content="website">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- CSS Files -->
+<link rel="stylesheet" href="styles/normalize.css">
+<link rel="stylesheet" href="styles/small.css">
+<link rel="stylesheet" href="styles/larger.css">
+
+<!-- JavaScript -->
+<script src="scripts/thankyou.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="header-container">
+
+        <a href="index.html" class="brand">
+            <img src="images/logo.svg" alt="Lagos Connect logo">
+            <span>Lagos Connect</span>
+        </a>
+
+        <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a href="discover.html">Discover</a>
+            <a href="directory.html" class="active" aria-current="page">Directory</a>
+            <a href="join.html">Join</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main class="thankyou-main">
+
+    <section class="thankyou-header">
+        <div class="success-icon">✓</div>
+
+        <h1>Thank You for Applying!</h1>
+
+        <p>
+            Your Lagos Connect membership application has been
+            successfully submitted. We're excited to have you
+            join our growing business community.
+        </p>
+    </section>
+
+    <section class="application-details">
+
+        <h2>Application Details</h2>
+
+        <div class="details-card">
+
+            <p><strong>First Name:</strong> <span id="first"></span></p>
+
+            <p><strong>Last Name:</strong> <span id="last"></span></p>
+
+            <p><strong>Email Address:</strong> <span id="email"></span></p>
+
+            <p><strong>Mobile Number:</strong> <span id="phone"></span></p>
+
+            <p><strong>Business Name:</strong> <span id="organization"></span></p>
+
+            <p><strong>Submission Date:</strong> <span id="timestamp"></span></p>
+
+        </div>
+
+        <p class="thankyou-note">
+            Thank you for choosing Lagos Connect.
+            Together, we're connecting businesses and creating opportunities.
+        </p>
+
+        <a href="index.html" class="home-button">Return to Homepage</a>
+
+    </section>
+
+</main>
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-contact">
+            <h2>Lagos Connect</h2>
+            <p>Ikeja, Lagos, Nigeria</p>
+            <p>Email: info@lagosconnect.example</p>
+            <p>Phone: 08065543270</p>
+        </div>
+
+        <div class="footer-development">
+            <p>Ameh Divine</p>
+            <p>WDD 231 - Web Frontend Development</p>
+            <p>© <span id="current-year"></span> Lagos Connect</p>
+            <p>Last Modified: <span id="last-modified"></span></p>
+        </div>
+ 
+    </div>
+
+</footer>
+
+</body>
+</html>

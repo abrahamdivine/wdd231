@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Join Lagos Connect and connect your business with opportunities, customers and entrepreneurs across Lagos.">
+
+<meta name="author" content="Ameh Divine">
+
+<title>Join Lagos Connect | Lagos Connect</title>
+
+<!-- Favicon -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+<!-- Facebook Open Graph Metadata -->
+<meta property="og:title" content="Lagos Connect | Join Page">
+<meta property="og:description" content="Discover and connect with businesses in Ikeja, Lagos.">
+<meta property="og:image" content="https://abrahamdivine.github.io/wdd231/chamber/images/hero.jpg">
+<meta property="og:url" content="https://abrahamdivine.github.io/wdd231/chamber/directory.html">
+<meta property="og:type" content="website">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- CSS Files -->
+<link rel="stylesheet" href="styles/normalize.css">
+<link rel="stylesheet" href="styles/small.css">
+<link rel="stylesheet" href="styles/larger.css">
+
+<!-- JavaScript -->
+<script src="scripts/join.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="header-container">
+
+        <a href="index.html" class="brand">
+            <img src="images/logo.svg" alt="Lagos Connect logo">
+            <span>Lagos Connect</span>
+        </a>
+
+        <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a href="discover.html">Discover</a>
+            <a href="directory.html" class="active" aria-current="page">Directory</a>
+            <a href="join.html">Join</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main class="join-main">
+
+    <section class="join-heading">
+        <h1>Join Lagos Connect</h1>
+        <p>Become part of a growing community of businesses and entrepreneurs creating opportunities across Lagos.</p>
+    </section>
+
+    <div class="join-layout">
+
+        <!-- MEMBERSHIP FORM -->
+        <section class="form-section">
+            <h2>Membership Application</h2>
+
+            <form method="get" action="thankyou.html" class="join-form">
+
+                <label>
+                    First Name
+                    <input type="text"
+                        name="first"
+                        title="Enter your first name"
+                        autocomplete="given-name"
+                        required>
+                </label>
+
+                <label>
+                    Last Name
+                    <input type="text"
+                        name="last"
+                        title="Enter your last name"
+                        autocomplete="family-name"
+                        required>
+                </label>
+
+                <label>
+                    Organizational Title
+                    <input type="text"
+                        name="org-title"
+                        title="Enter your organizational title using at least seven letters, spaces or hyphens"
+                        autocomplete="organization-title"
+                        pattern="[A-Za-z -]{7,}"
+                        required>
+                </label>
+
+                <label>
+                    Email Address
+                    <input type="email"
+                        name="email"
+                        title="Enter a valid email address"
+                        autocomplete="email"
+                        placeholder="example@email.com"
+                        required>
+                </label>
+
+                <label>
+                    Mobile Phone Number
+                    <input type="tel"
+                        name="phone"
+                        title="Enter your mobile phone number"
+                        autocomplete="tel"
+                        required>
+                </label>
+
+                <label>
+                    Business/Organization Name
+                    <input type="text"
+                        name="organization"
+                        title="Enter your business or organization name"
+                        autocomplete="organization"
+                        required>
+                </label>
+
+                <label>
+                    Membership Level
+                    <select name="membership" required>
+                        <option value="" disabled selected>Select a membership level</option>
+                        <option value="np">NP Membership</option>
+                        <option value="bronze">Bronze Membership</option>
+                        <option value="silver">Silver Membership</option>
+                        <option value="gold">Gold Membership</option>
+                    </select>
+                </label>
+
+                <label>
+                    Business/Organization Description
+                    <textarea name="description"
+                        title="Describe your business or organization"
+                        rows="5"></textarea>
+                </label>
+
+                <input type="hidden" name="timestamp" id="timestamp">
+
+                <input type="submit" value="Submit Application" class="submit-button">
+
+            </form>
+        </section>
+
+        <!-- MEMBERSHIP LEVEL CARDS -->
+        <section class="membership-section">
+            <h2>Membership Levels</h2>
+
+            <div class="membership-cards">
+
+                <article class="membership-card">
+                    <h3>NP Membership</h3>
+                    <p>Free membership for nonprofit organizations.</p>
+                    <button type="button" onclick="document.getElementById('np-modal').showModal()">
+                        View Benefits
+                    </button>
+                </article>
+
+                <article class="membership-card">
+                    <h3>Bronze Membership</h3>
+                    <p>Start building your business connections.</p>
+                    <button type="button" onclick="document.getElementById('bronze-modal').showModal()">
+                        View Benefits
+                    </button>
+                </article>
+
+                <article class="membership-card">
+                    <h3>Silver Membership</h3>
+                    <p>Enjoy more visibility and business opportunities.</p>
+                    <button type="button" onclick="document.getElementById('silver-modal').showModal()">
+                        View Benefits
+                    </button>
+                </article>
+
+                <article class="membership-card">
+                    <h3>Gold Membership</h3>
+                    <p>Get premium exposure and exclusive benefits.</p>
+                    <button type="button" onclick="document.getElementById('gold-modal').showModal()">
+                        View Benefits
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- MEMBERSHIP MODALS -->
+
+    <dialog id="np-modal">
+        <h2>NP Membership Benefits</h2>
+        <ul>
+            <li>Free business directory listing.</li>
+            <li>Access to community networking events.</li>
+            <li>Access to nonprofit opportunities.</li>
+        </ul>
+        <button type="button" onclick="this.closest('dialog').close()">Close</button>
+    </dialog>
+
+    <dialog id="bronze-modal">
+        <h2>Bronze Membership Benefits</h2>
+        <ul>
+            <li>All NP membership benefits.</li>
+            <li>Business training opportunities.</li>
+            <li>Access to selected business events.</li>
+        </ul>
+        <button type="button" onclick="this.closest('dialog').close()">Close</button>
+    </dialog>
+
+    <dialog id="silver-modal">
+        <h2>Silver Membership Benefits</h2>
+        <ul>
+            <li>All Bronze membership benefits.</li>
+            <li>Discounts on selected events.</li>
+            <li>Additional business promotion opportunities.</li>
+        </ul>
+        <button type="button" onclick="this.closest('dialog').close()">Close</button>
+    </dialog>
+
+    <dialog id="gold-modal">
+        <h2>Gold Membership Benefits</h2>
+        <ul>
+            <li>All Silver membership benefits.</li>
+            <li>Priority business spotlight opportunities.</li>
+            <li>Premium advertising opportunities.</li>
+            <li>Exclusive networking opportunities.</li>
+        </ul>
+        <button type="button" onclick="this.closest('dialog').close()">Close</button>
+    </dialog>
+
+</main>
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-contact">
+            <h2>Lagos Connect</h2>
+            <p>Ikeja, Lagos, Nigeria</p>
+            <p>Email: info@lagosconnect.example</p>
+            <p>Phone: 08065543270</p>
+        </div>
+
+        <div class="footer-development">
+            <p>Ameh Divine</p>
+            <p>WDD 231 - Web Frontend Development</p>
+            <p>© <span id="current-year"></span> Lagos Connect</p>
+            <p>Last Modified: <span id="last-modified"></span></p>
+        </div>
+ 
+    </div>
+
+</footer>
+
+</body>
+</html>
